@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test, lint and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build artifacts and packaging metadata
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and temporary files
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# Local tool and editor settings
+.vscode/
+.idea/
+.opencode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# Generated system reports and local exports (the ``reports/`` package is source code)
+/report.json
+/report.txt
+/system-info.json
+/system-info.txt
+/sysinfo-report.json
+/sysinfo-report.txt
+/sysinfo_audit/
+/sysinfo_check/
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
+.DS_Store

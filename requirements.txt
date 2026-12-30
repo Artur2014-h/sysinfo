@@ -1,0 +1,2 @@
+# Runtime dependency (Windows 10/11, Python 3.11+).
+psutil>=6.0,<8.0
